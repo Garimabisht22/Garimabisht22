@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://garimabisht22.github.io/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/garima-bisht-2206/">LinkedIn</a> ·
   <a href="mailto:bisht.garima01@gmail.com">Email</a> ·
   <a href="https://miss.code.blog/">Blog</a> ·
