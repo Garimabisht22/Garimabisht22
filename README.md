@@ -30,9 +30,9 @@ I also mentor junior developers, review code and work with design, backend and Q
 
 | Project | What you’ll find |
 | --- | --- |
+| [Cost Delta](https://github.com/Garimabisht22/cost-delta) | An Angular 22 spending review tool. Compare two months of cloud costs, trace changes to individual services and export filtered results locally. |
+| [Locale Check](https://github.com/Garimabisht22/locale-check) | A dependency-free TypeScript CLI that flags missing translations and dropped interpolation variables before release. |
 | [Loan Risk Early Warning](https://github.com/Garimabisht22/loan-risk-early-warning) | A prototype that uses synthetic loan records to explain which borrowers may need review over the next 30 days. [Walk through the demo](https://github.com/Garimabisht22/loan-risk-early-warning/blob/HEAD/DEMO_GUIDE.md). |
-| [Task Manager](https://github.com/Garimabisht22/task-management-frontend) | An Angular 18 app with registration, sign-in and a dashboard. [Explore the API](https://github.com/Garimabisht22/task-management-api). |
-| [Quiz Game](https://github.com/Garimabisht22/quizGame-ng) | An earlier Angular 13 project that brings my interest in games into the browser. |
 
 ## Tools I reach for
 
