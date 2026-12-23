@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://garimabisht22.github.io/">Portfolio</a> ·
+  <a href="https://garimabisht22.github.io/angular-decoded/">Angular Decoded</a> ·
   <a href="https://www.linkedin.com/in/garima-bisht-2206/">LinkedIn</a> ·
   <a href="mailto:bisht.garima01@gmail.com">Email</a> ·
   <a href="https://miss.code.blog/">Blog</a> ·
@@ -27,13 +28,19 @@ I’ve spent five years building Angular applications for people who manage clou
 
 I also mentor junior developers, review code and work with design, backend and QA teams to take features through release.
 
-## Explore my public projects
+## Angular Decoded
 
-| Project | What you’ll find |
-| --- | --- |
-| [Cost Delta](https://github.com/Garimabisht22/cost-delta) | An Angular 22 spending review tool. Compare two months of cloud costs, trace changes to individual services and export filtered results locally. |
-| [Locale Check](https://github.com/Garimabisht22/locale-check) | A dependency-free TypeScript CLI that flags missing translations and dropped interpolation variables before release. |
-| [Loan Risk Early Warning](https://github.com/Garimabisht22/loan-risk-early-warning) | A prototype that uses synthetic loan records to explain which borrowers may need review over the next 30 days. [Walk through the demo](https://github.com/Garimabisht22/loan-risk-early-warning/blob/HEAD/DEMO_GUIDE.md). |
+I built [Angular Decoded](https://garimabisht22.github.io/angular-decoded/) for the moments when I know how to use something but want to explain **why it works**. It’s a collection of 20 visual lessons with interactive examples and short interview practice rounds.
+
+[![Animation following npm start from package.json through the Angular CLI to the browser](https://raw.githubusercontent.com/Garimabisht22/angular-decoded/main/lesson-preview.gif)](https://garimabisht22.github.io/angular-decoded/#angular-json)
+
+Try [following the path of `npm start`](https://garimabisht22.github.io/angular-decoded/#angular-json) or [slowing down a search request](https://garimabisht22.github.io/angular-decoded/#switchMap) to see what happens when the next query arrives.
+
+[Browse the lessons](https://garimabisht22.github.io/angular-decoded/) · [Take a three-question quiz](https://garimabisht22.github.io/angular-decoded/#quiz) · [View source](https://github.com/Garimabisht22/angular-decoded)
+
+## Another project
+
+[Loan Risk Early Warning](https://github.com/Garimabisht22/loan-risk-early-warning) uses synthetic loan records to help analysts prioritize borrowers for review over the next 30 days. [Walk through the demo](https://github.com/Garimabisht22/loan-risk-early-warning/blob/main/DEMO_GUIDE.md).
 
 ## Tools I reach for
 
