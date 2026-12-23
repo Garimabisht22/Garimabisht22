@@ -18,11 +18,11 @@
   <a href="https://www.codechef.com/users/dignity_01">CodeChef</a>
 </p>
 
-I’ve spent five years building Angular applications for people who manage cloud costs, Microsoft 365 accounts and sales leads. My favorite frontend problems start with a question like *“What does someone need to see first when they’re looking at 74 Azure subscriptions?”*
+I’ve spent five years building Angular applications that help teams manage cloud costs, Microsoft 365 accounts and sales leads. I enjoy making complex things easier to understand, whether I’m designing a dashboard for users or building an interactive example for another developer.
 
 ## What I’ve built at work
 
-- **PowerBoard** — I built interactive dashboards that helped teams identify over **$740,000 in potential monthly savings** across those 74 subscriptions.
+- **PowerBoard** — I built interactive dashboards that helped teams identify over **$740,000 in potential monthly savings** across 74 Azure subscriptions.
 - **OfficeBoard** — I took Microsoft single sign-on from proof of concept through rollout, removing manual login steps for thousands of administrators across **20+ organizations**.
 - **Agents Verse** — I led frontend development from scratch in Angular 18, turning 15+ static pages into reusable components and using Signals to keep credit balances consistent across screens.
 
